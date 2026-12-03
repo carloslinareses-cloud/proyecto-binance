@@ -16,9 +16,9 @@
       "cash": 14.274191665227484,
       "position": 0.0,
       "avg_entry": 0.0,
-      "price": 59844.51,
-      "sma_fast": 71460.0,
-      "sma_slow": 59373.34,
+      "price": 52683.92,
+      "sma_fast": 68314.0,
+      "sma_slow": 58934.83,
       "trend": "DOWN",
       "signal": "FLAT",
       "strat": "Donchian 20/10 (breakout)",
@@ -29,9 +29,9 @@
       "cash": 15.03845943704452,
       "position": 0.0,
       "avg_entry": 0.0,
-      "price": 1672.66,
-      "sma_fast": 1665.37,
-      "sma_slow": 1795.22,
+      "price": 1524.76,
+      "sma_fast": 1638.15,
+      "sma_slow": 1770.09,
       "trend": "DOWN",
       "signal": "FLAT",
       "strat": "SMA 7/25 (cruce)",
@@ -7721,9 +7721,15 @@
       "total_equity": 29.31,
       "BTCUSDT": 59844.51,
       "ETHUSDT": 1672.66
+    },
+    {
+      "time": "2026-12-03T11:57:46+00:00",
+      "total_equity": 29.31,
+      "BTCUSDT": 52683.92,
+      "ETHUSDT": 1524.76
     }
   ],
-  "updated_at": "2026-12-02T09:27:25+00:00",
+  "updated_at": "2026-12-03T11:57:46+00:00",
   "total": {
     "equity": 29.31,
     "start": 25.0,
