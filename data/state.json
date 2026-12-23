@@ -16,8 +16,8 @@
       "cash": 14.274191665227484,
       "position": 0.0,
       "avg_entry": 0.0,
-      "price": 47863.48,
-      "sma_fast": 58934.83,
+      "price": 47244.36,
+      "sma_fast": 52853.16,
       "sma_slow": 44038.03,
       "trend": "DOWN",
       "signal": "FLAT",
@@ -26,19 +26,27 @@
     },
     "ETHUSDT": {
       "start_cash": 12.5,
-      "cash": 15.03845943704452,
-      "position": 0.0,
-      "avg_entry": 0.0,
-      "price": 1539.45,
-      "sma_fast": 1492.35,
-      "sma_slow": 1499.69,
-      "trend": "DOWN",
-      "signal": "FLAT",
+      "cash": 0.0,
+      "position": 0.009871555091108736,
+      "avg_entry": 1521.89,
+      "price": 1521.89,
+      "sma_fast": 1516.46,
+      "sma_slow": 1494.96,
+      "trend": "UP",
+      "signal": "LONG",
       "strat": "SMA 7/25 (cruce)",
-      "equity": 15.04
+      "equity": 15.02
     }
   },
   "trades": [
+    {
+      "time": "2026-12-23T01:46:38+00:00",
+      "symbol": "ETHUSDT",
+      "side": "BUY",
+      "price": 1521.89,
+      "qty": 0.00987156,
+      "value": 15.04
+    },
     {
       "time": "2026-10-09T05:18:28+00:00",
       "symbol": "ETHUSDT",
@@ -8057,13 +8065,19 @@
       "total_equity": 29.31,
       "BTCUSDT": 47863.48,
       "ETHUSDT": 1539.45
+    },
+    {
+      "time": "2026-12-23T01:46:38+00:00",
+      "total_equity": 29.29,
+      "BTCUSDT": 47244.36,
+      "ETHUSDT": 1521.89
     }
   ],
-  "updated_at": "2026-12-22T21:31:07+00:00",
+  "updated_at": "2026-12-23T01:46:38+00:00",
   "total": {
-    "equity": 29.31,
+    "equity": 29.29,
     "start": 25.0,
-    "pnl": 4.31,
-    "pnl_pct": 17.24
+    "pnl": 4.29,
+    "pnl_pct": 17.16
   }
 }
