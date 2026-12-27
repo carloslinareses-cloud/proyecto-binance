@@ -16,7 +16,7 @@
       "cash": 14.274191665227484,
       "position": 0.0,
       "avg_entry": 0.0,
-      "price": 49974.59,
+      "price": 50070.19,
       "sma_fast": 50433.05,
       "sma_slow": 44843.37,
       "trend": "UP",
@@ -29,13 +29,13 @@
       "cash": 0.0,
       "position": 0.009871555091108736,
       "avg_entry": 1521.89,
-      "price": 1597.47,
-      "sma_fast": 1555.38,
-      "sma_slow": 1482.93,
+      "price": 1604.72,
+      "sma_fast": 1556.41,
+      "sma_slow": 1483.22,
       "trend": "UP",
       "signal": "LONG",
       "strat": "SMA 7/25 (cruce)",
-      "equity": 15.77
+      "equity": 15.84
     }
   },
   "trades": [
@@ -8185,13 +8185,19 @@
       "total_equity": 30.04,
       "BTCUSDT": 49974.59,
       "ETHUSDT": 1597.47
+    },
+    {
+      "time": "2026-12-27T20:05:54+00:00",
+      "total_equity": 30.11,
+      "BTCUSDT": 50070.19,
+      "ETHUSDT": 1604.72
     }
   ],
-  "updated_at": "2026-12-27T15:35:24+00:00",
+  "updated_at": "2026-12-27T20:05:54+00:00",
   "total": {
-    "equity": 30.04,
+    "equity": 30.11,
     "start": 25.0,
-    "pnl": 5.04,
-    "pnl_pct": 20.16
+    "pnl": 5.11,
+    "pnl_pct": 20.44
   }
 }
