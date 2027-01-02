@@ -13,32 +13,41 @@
   "symbols": {
     "BTCUSDT": {
       "start_cash": 12.5,
-      "cash": 0.0,
-      "position": 0.0002798780908663485,
-      "avg_entry": 50950.46,
-      "price": 47267.23,
+      "cash": 13.123861994737286,
+      "position": 0.0,
+      "avg_entry": 0.0,
+      "price": 46938.29,
       "sma_fast": 49999.98,
       "sma_slow": 47067.71,
       "trend": "DOWN",
-      "signal": "LONG",
+      "signal": "FLAT",
       "strat": "Donchian 20/10 (breakout)",
-      "equity": 13.23
+      "equity": 13.12
     },
     "ETHUSDT": {
       "start_cash": 12.5,
       "cash": 0.0,
       "position": 0.009871555091108736,
       "avg_entry": 1521.89,
-      "price": 1544.08,
-      "sma_fast": 1568.8,
-      "sma_slow": 1511.78,
+      "price": 1521.43,
+      "sma_fast": 1565.56,
+      "sma_slow": 1510.87,
       "trend": "UP",
       "signal": "LONG",
       "strat": "SMA 7/25 (cruce)",
-      "equity": 15.24
+      "equity": 15.02
     }
   },
   "trades": [
+    {
+      "time": "2027-01-02T09:59:59+00:00",
+      "symbol": "BTCUSDT",
+      "side": "SELL",
+      "price": 46938.29,
+      "qty": 0.00027988,
+      "value": 13.12,
+      "pnl": -1.14
+    },
     {
       "time": "2026-12-31T03:35:10+00:00",
       "symbol": "BTCUSDT",
@@ -8313,13 +8322,19 @@
       "total_equity": 28.47,
       "BTCUSDT": 47267.23,
       "ETHUSDT": 1544.08
+    },
+    {
+      "time": "2027-01-02T09:59:59+00:00",
+      "total_equity": 28.14,
+      "BTCUSDT": 46938.29,
+      "ETHUSDT": 1521.43
     }
   ],
-  "updated_at": "2027-01-02T02:50:06+00:00",
+  "updated_at": "2027-01-02T09:59:59+00:00",
   "total": {
-    "equity": 28.47,
+    "equity": 28.14,
     "start": 25.0,
-    "pnl": 3.47,
-    "pnl_pct": 13.88
+    "pnl": 3.14,
+    "pnl_pct": 12.56
   }
 }
